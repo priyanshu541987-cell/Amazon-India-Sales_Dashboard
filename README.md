@@ -26,7 +26,7 @@ This dashboard analyzes Indian Amazon product sales to give business stakeholder
 - **Cancellation Rate %** = `=COUNTIF(Order_Status, "Cancelled") / Total Orders` → **5.00%**
 
 ## 5. Dashboard preview
-
+ ![Dashboard](screenshots/dashboard.png)
 
 ## 6. Key findings
 1. **Overall Performance & Trend:** The business generated **₹15.58 Cr** in total sales and **₹3.32 Cr** in profit (**21.29%** profit margin) across **10,000 orders** (**24,926 units**, **₹15,579 AOV**). Sales remained steady in 2024–2025, rising **+7.2%** in 2026 (Jan–Aug YoY), peaking in **July 2026 (₹64.44 L)** and dipping in **April 2025 (₹39.99 L)**.

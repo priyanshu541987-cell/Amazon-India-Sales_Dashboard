@@ -40,7 +40,7 @@ This dashboard analyzes Indian Amazon product sales to give business stakeholder
 3. **Grow Weak Categories & Top Markets:** Bundle Pantry & Groceries items to lift order volume and focus Amazon FBA stock in the top 3 states (Maharashtra, Karnataka, and Delhi) that drive 49% of total sales.
 
 ## 8. How to use the dashboard
-Use the **Category** slicer on the left panel (`Apparel & Fashion`, `Beauty & Personal Care`, `Electronics & Mobiles`, `Home & Kitchen`, `Pantry & Groceries`) to dynamically filter the KPI cards and charts. Click the clear-filter icon on the slicer to return to the full dataset view.
+Use the **Category** slicer on the left panel (`Apparel & Fashion`, `Beauty & Personal Care`, `Electronics & Mobiles`, `Home & Kitchen`, `Pantry & Groceries`) to dynamically filter the charts. Click the clear-filter icon on the slicer to return to the full dataset view.
 
 ## 9. Limitations
 The dataset does not include customer-level demographics, marketing ad spend, exact shipping costs, or specific reason codes behind returns and cancellations.
